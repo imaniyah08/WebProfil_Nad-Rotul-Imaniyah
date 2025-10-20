@@ -197,7 +197,7 @@
     <section id="home" class="active">
       <h2>Selamat Datang!</h2>
       <img src="aku ima.jpg" alt="Foto Profil">
-      <p>Halo! Saya <b>Nad Rotul Imaniyah</b>, mahasiswa Pendidikan Teknologi Informasi yang memiliki ketertarikan pada bidang <i>web development</i>, desain digital, serta teknologi pendidikan. Website ini menampilkan profil, pengalaman, dan karya yang telah saya buat.</p>
+      <p>Halo! Saya <b>Nad Rotul Imaniyah</b>, mahasiswi Pendidikan Teknologi Informasi yang memiliki ketertarikan pada bidang <i>web development</i>, desain digital, serta teknologi pendidikan. Website ini menampilkan profil, pengalaman, dan karya yang telah saya buat.</p>
     </section>
 
     <!-- ABOUT -->
